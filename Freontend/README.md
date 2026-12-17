@@ -69,12 +69,5 @@ This will start the application at http://localhost:5173 (or another port if 517
 
 ## 🔗 Related Repositories
 
-- [Backend API - SpringBoot App](https://github.com/Sebaspallero/inventory-management-API).
+- [Backend API - SpringBoot App]
 
-## 📫 Contact
-Feel free to reach out:
-
-- GitHub: @Sebaspallero
-- Email: sebastianpallerodev@gmail.com
-
-⭐ Please consider giving it a star! It helps with visibility and encourages further development.
