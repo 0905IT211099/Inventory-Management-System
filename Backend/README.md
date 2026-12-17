@@ -2,7 +2,7 @@
 
 This repository contains the **backend** of an Inventory Management System built with **Spring Boot**. It exposes a RESTful API to handle business logic and data operations such as product tracking, supplier management, order processing, and manual stock movements.
 
-The backend is designed to serve as the core logic and data provider for the system. It can be consumed by any frontend or external system. A **frontend** client for this system is also available and can be found [here](https://github.com/Sebaspallero/inventory-managment-front).
+The backend is designed to serve as the core logic and data provider for the system. It can be consumed by any frontend or external system.The frontend application is available in the Frontend folder of this repository.
 
 ## 🚀 Features
 
@@ -88,10 +88,6 @@ Set variables in .vscode/launch.json or your environment before running the app.
 ./mvnw spring-boot:run
 ```
 
-## 🔗Related Repositories
-
-- [Frontend Client - React App](https://github.com/Sebaspallero/inventory-managment-front).
-
 ## 📖 OpenAPI Documentation
 
 This project uses OpenAPI 2.8.6 and Swagger UI to provide interactive documentation for the REST API.
@@ -109,11 +105,8 @@ http://localhost:8080/swagger-ui/index.html
 - OpenAPI YAML: ```GET /v3/api-docs.yaml```
 
 
-## 📫 Contact
+## Project Repository
 
-Feel free to reach out:
-
-- GitHub: [@Sebaspallero](https://github.com/Sebaspallero) 
-- Email: sebastianpallerodev@gmail.com
+GitHub: https://github.com/0905IT211099/Inventory-Management-System
 
 ⭐ **Please consider giving it a star!** It helps visibility and motivates further development.
