@@ -108,5 +108,3 @@ http://localhost:8080/swagger-ui/index.html
 ## Project Repository
 
 GitHub: https://github.com/0905IT211099/Inventory-Management-System
-
-⭐ **Please consider giving it a star!** It helps visibility and motivates further development.
